@@ -171,7 +171,15 @@ If you cannot edit the PR, ask the repository owner to add the `close` syntax fo
 
 ### Claiming Your Bitcoin Bounty
 
-**Step-by-Step Claiming Process**
+There are **three distinct steps** to getting paid: **merge**, **claim**, and **withdraw**. Each step is separate and must be completed in order.
+
+#### Step 1: Merge (Automatic Credit)
+
+When your pull request is merged into the target repository **and** your PR description contains the `close #[issue-number]` syntax, the Lightning Bounties platform automatically credits the bounty amount to your account balance. No manual action is needed at this stage — the GitHub API acts as an oracle to verify the merge.
+
+#### Step 2: Claim (Manual Verification)
+
+After the merge is detected, you must manually claim the bounty on the platform:
 
 1. **Visit the Platform**: Go to [app.lightningbounties.com](https://app.lightningbounties.com)
 2. **Find Your Bounty**: [Look for your bounty](https://docs.lightningbounties.com/docs/getting-started/solving-a-bounty/looking-for-a-project-to-get-rewarded)
@@ -180,16 +188,30 @@ If you cannot edit the PR, ask the repository owner to add the `close` syntax fo
    * Click on "Claim Reward"
    * Add your pull request number
    * Click the "Check" button to verify eligibility
-4. **Receive Payment**: The reward will be added to your balance and paid instantly via the Lightning Network
+4. **Confirmation**: The reward will be added to your platform balance
 
 <figure><img src=".gitbook/assets/solvedCard (1).png" alt=""><figcaption></figcaption></figure>
+
+#### Step 3: Withdraw (Manual Transfer)
+
+Once the bounty is claimed and credited to your balance, you must withdraw the sats to your Lightning wallet:
+
+1. Go to your account dashboard on [app.lightningbounties.com](https://app.lightningbounties.com)
+2. Click "Withdraw"
+3. Generate a Lightning invoice from your wallet
+4. Paste the invoice and confirm
+5. Receive funds instantly in your Lightning wallet
 
 **Payment Requirements**
 
 * Your pull request must be merged
 * The PR description must contain `close #[issue-number]` syntax
 * Lightning Bounties uses the GitHub API as an oracle to prevent fraudulent claims
-* Payments are processed automatically when all conditions are met
+* Merge triggers automatic credit; claiming and withdrawing are manual steps
+
+{% hint style="info" %}
+**Summary**: Merge → Claim → Withdraw. The merge is automatic (if close syntax is present). Claiming and withdrawing require manual action on the platform.
+{% endhint %}
 
 ### Common Documentation Bounties
 
@@ -305,7 +327,9 @@ git push origin improve-documentation
 
 ```
 
-Create pull request on GitHub with `close #[issue-number]` in description.
+**Important**: The `close #[issue-number]` in the commit message above is for reference only. The closing keyword **must** be in the **pull request description** itself — not just the commit message — for the Lightning Bounties platform to detect and credit your bounty. A commit message alone does **not** trigger the automated reward claim.
+
+Create pull request on GitHub with `close #[issue-number]` in the PR description (not just the commit message).
 
 ### Repository Structure
 

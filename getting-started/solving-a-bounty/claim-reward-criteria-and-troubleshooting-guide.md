@@ -233,12 +233,27 @@ For more details on linking PRs to issues, see [GitHub’s guide on linking pull
 
 #### Common Errors and Solutions
 
-| Error                 | Description                              | Solution                                      |
-| --------------------- | ---------------------------------------- | --------------------------------------------- |
-| Missing link syntax   | PR doesn't include `close #issue-number` | Edit PR description or create follow-up PR    |
-| Wrong issue number    | PR references incorrect issue            | Edit PR or create new PR with correct number  |
-| Not claiming reward   | Forgot to click "Claim Reward" button    | Go to Lightning Bounties app and click button |
-| Issue already claimed | Another dev claimed the bounty first     | Check issue status before working on it       |
+| Error                     | Description                                                                 | Solution                                                                 |
+| ------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Missing link syntax       | PR doesn't include `close #issue-number`                                    | Edit PR description or create follow-up PR                                |
+| Wrong issue number        | PR references incorrect issue                                               | Edit PR or create new PR with correct number                             |
+| Not claiming reward       | Forgot to click "Claim Reward" button                                       | Go to Lightning Bounties app and click button                            |
+| Issue already claimed      | Another dev claimed the bounty first                                        | Check issue status before working on it                                   |
+| Merged into default branch | PR was merged but issue not linked (missing `close` syntax in PR description) | Edit PR description to add `close #issue-number`, or create a follow-up PR |
+| No winner found           | Platform could not identify a winner for the bounty                         | Verify PR was merged into default branch and `close #issue-number` is in PR description |
+| Lock time not expired     | Bounty is still locked and cannot be claimed yet                            | Wait for the lock time to expire, then retry the claim                   |
+| Wrong GitHub login        | Logged in with a different GitHub account than the one that submitted the PR | Log out and re-authenticate with the correct GitHub account              |
+
+#### Pre-Claim Checklist
+
+Before clicking "Claim Reward", verify all of the following:
+
+- [ ] PR is merged into the repository's default branch (main or master)
+- [ ] PR description contains `close #issue-number` (or `closes #issue-number`)
+- [ ] You are logged into Lightning Bounties with the same GitHub account that submitted the PR
+- [ ] The bounty is not already claimed by another contributor
+- [ ] Any bounty lock time has expired
+- [ ] Your Lightning Bounties account balance is visible on the platform
 
 ### Best Practices
 

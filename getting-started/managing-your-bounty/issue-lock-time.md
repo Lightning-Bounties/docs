@@ -13,7 +13,7 @@ The reward does **NOT** automatically become revoked after the lock time is over
 * If a reward is unlocked, this simply means that that reward could be expire by the poster.
 {% endhint %}
 
-Lock time helps bounty hunters know the reward will be available by the time they submit their solution. But being able to expire rewards is neccessary because sometimes you solve the issue yourself or your priorities for development change.
+Lock time helps bounty hunters know the reward will be available by the time they submit their solution. But being able to expire rewards is necessary because sometimes you solve the issue yourself or your priorities for development change.
 
 <sub>_We recommend two weeks as a standard lock time, to give your hunters time to submit a PR, but also a short enough time to iterate on your bounty postings and format._</sub>
 

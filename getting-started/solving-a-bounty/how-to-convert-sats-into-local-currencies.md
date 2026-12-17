@@ -105,6 +105,8 @@ Rules, fees, and availability can change. If you are moving a meaningful amount,
 
 ### **4b. Deposit BTC to the exchange**
 
+> If your sats are on Lightning Bounties, first withdraw them to a Lightning-enabled wallet or exchange using the steps in [Part (2)](#part-2-how-to-withdraw-sats-from-lightning-bounties-to-coinbase) above, then deposit to your chosen exchange.
+
 1. Create a BTC deposit address in the exchange app.
 2. Send BTC from your current wallet/exchange to that deposit address.
 3. Wait for the deposit to confirm.

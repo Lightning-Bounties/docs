@@ -327,7 +327,9 @@ git push origin improve-documentation
 
 ```
 
-Create pull request on GitHub with `close #[issue-number]` in description.
+**Important**: The `close #[issue-number]` in the commit message above is for reference only. The closing keyword **must** be in the **pull request description** itself — not just the commit message — for the Lightning Bounties platform to detect and credit your bounty. A commit message alone does **not** trigger the automated reward claim.
+
+Create pull request on GitHub with `close #[issue-number]` in the PR description (not just the commit message).
 
 ### Repository Structure
 
